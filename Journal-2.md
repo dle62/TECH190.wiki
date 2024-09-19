@@ -4,3 +4,4 @@ Week 2
 * Designing the main characters and bosses.
 * Browsing through itch.io for free assets (backgrounds and minions).
 * Writing the story for the game.
+* Read the textbook to chapter 4.
