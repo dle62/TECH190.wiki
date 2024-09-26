@@ -6,3 +6,4 @@ Week 3
 * Designing the stage.
 * Finished the story.
 * Read textbook to chapter 9.
+* Writing the game pitch.
